@@ -18,3 +18,5 @@ Top 20 Collaboration Software 2019 - Compare Reviews - Capterra
 https://www.capterra.com/collaboration-software/
 Collaboration software designed to help teams share files, manage tasks, ..... Jira Software is the software development tool used by agile teams to plan, track, ...
 Software Documentation: 6 Best Practices That Work - DevTeam.Space
+
+[구입리스트]
